@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0051-n-queens) |
 | [0198-house-robber](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0198-house-robber) |
+| [0283-move-zeroes](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0283-move-zeroes) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2614-prime-in-diagonal](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/2614-prime-in-diagonal) |
 | [3115-maximum-prime-difference](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/3115-maximum-prime-difference) |
@@ -118,4 +119,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0037-sudoku-solver) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
