@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0283-move-zeroes) |
 | [1310-xor-queries-of-a-subarray](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1310-xor-queries-of-a-subarray) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2614-prime-in-diagonal](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/2614-prime-in-diagonal) |
 | [3115-maximum-prime-difference](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/3115-maximum-prime-difference) |
 | [3483-unique-3-digit-even-numbers](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/3483-unique-3-digit-even-numbers) |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0241-different-ways-to-add-parentheses](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0241-different-ways-to-add-parentheses) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1922-count-good-numbers](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1922-count-good-numbers) |
 | [2523-closest-prime-numbers-in-range](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/2523-closest-prime-numbers-in-range) |
 | [2614-prime-in-diagonal](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/2614-prime-in-diagonal) |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/3483-unique-3-digit-even-numbers) |
 ## Queue
 |  |
@@ -110,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0052-n-queens-ii) |
 | [0131-palindrome-partitioning](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0131-palindrome-partitioning) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Algorithm X
 |  |
 | ------- |
@@ -128,9 +132,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1310-xor-queries-of-a-subarray](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1310-xor-queries-of-a-subarray) |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/2220-minimum-bit-flips-to-convert-number) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1310-xor-queries-of-a-subarray](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1310-xor-queries-of-a-subarray) |
+## Combinatorics
+|  |
+| ------- |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1863-sum-of-all-subset-xor-totals) |
 <!---LeetCode Topics End-->
