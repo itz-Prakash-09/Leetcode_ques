@@ -123,4 +123,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0283-move-zeroes](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0283-move-zeroes) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/2220-minimum-bit-flips-to-convert-number) |
 <!---LeetCode Topics End-->
