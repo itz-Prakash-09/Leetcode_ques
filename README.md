@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1310-xor-queries-of-a-subarray](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1310-xor-queries-of-a-subarray) |
+| [1441-build-an-array-with-stack-operations](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1441-build-an-array-with-stack-operations) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2614-prime-in-diagonal](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/2614-prime-in-diagonal) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1441-build-an-array-with-stack-operations](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1441-build-an-array-with-stack-operations) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## String
 |  |
@@ -107,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/0020-valid-parentheses) |
+| [1441-build-an-array-with-stack-operations](https://github.com/itz-Prakash-09/Leetcode_ques/tree/master/1441-build-an-array-with-stack-operations) |
 ## Backtracking
 |  |
 | ------- |
